@@ -1,5 +1,6 @@
 # what is it:
 simple "framework" that can be implemented in game cheats as an external window overlay.
+(this is one of my first c++ projects i made a long time ago)
 
 # how to use:
 todo
