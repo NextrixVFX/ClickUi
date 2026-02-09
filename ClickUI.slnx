@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ClickUI.vcxproj" Id="1fe588bc-e51b-4047-a736-af92efc57d0f" />
+</Solution>
